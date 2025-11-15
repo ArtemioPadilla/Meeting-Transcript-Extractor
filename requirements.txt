@@ -1,0 +1,9 @@
+# Meeting Transcript Extractor - Requirements
+# Python 3.11+
+
+# HTML Parsing
+beautifulsoup4==4.13.4      # HTML/XML parser for extracting transcript data
+soupsieve==2.7              # CSS selector support for BeautifulSoup
+
+# Type Hints (Python 3.11 compatibility)
+typing_extensions==4.14.1   # Backported type hints for better IDE support
