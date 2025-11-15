@@ -40,25 +40,72 @@ A Python tool that automatically extracts conversation transcripts from HTML fil
 source .venv/bin/activate
 ```
 
-3. Run the extractor:
+3. (Optional) Install dependencies:
 ```bash
-python run-extractor.py
+pip install -r requirements.txt
+# or
+make install
 ```
 
-That's it! The script will process `div.html` by default and generate three output files.
+4. Try it out with example files:
+```bash
+python cli.py example
+# or
+make example
+```
+
+That's it! You can now process your own HTML transcripts.
 
 ## Usage
 
-### Basic Usage
+### Option 1: Python CLI Tool (Recommended)
 
-Process the default file (`div.html`):
+The CLI tool provides a convenient interface with additional features:
+
 ```bash
-python run-extractor.py
+# Extract a specific file
+python cli.py extract your-transcript.html
+
+# Extract with custom output name
+python cli.py extract meeting.html -o team_standup
+
+# Process example files
+python cli.py example
+
+# Clean generated files
+python cli.py clean
+
+# Show help
+python cli.py --help
 ```
 
-### Process a Specific File
+### Option 2: Makefile (Unix/Linux/macOS)
+
+Quick commands using Make:
 
 ```bash
+# Extract a specific file
+make extract FILE=your-transcript.html
+
+# Process example files
+make example
+
+# Clean generated files
+make clean
+
+# Show help
+make help
+```
+
+### Option 3: Direct Script Usage
+
+Process files directly with the Python script:
+
+```bash
+# Process default file (div.html)
+python run-extractor.py
+
+# Process a specific file
 python run-extractor.py your-transcript.html
 ```
 
@@ -136,6 +183,25 @@ Structured JSON with complete metadata:
 - ✅ Sentence-level timestamps
 - ✅ Second precision
 - ℹ️ Note: Timestamp URLs not available in static HTML
+
+## Try It Out with Examples
+
+The `examples/` folder contains sample HTML files in both formats. Perfect for testing or learning:
+
+```bash
+# Process both sample files
+python cli.py example
+# or
+make example
+
+# Outputs will be saved to examples/output/
+```
+
+Sample files included:
+- `examples/div_tldv.html` - tldv.io format sample
+- `examples/div_fireflies.html` - fireflies.ai format sample
+
+See [`examples/README.md`](examples/README.md) for more details.
 
 ## How to Get HTML Files
 

@@ -1,0 +1,34 @@
+[
+  {
+    "index": 0,
+    "speaker": "Alice Johnson",
+    "text": "Good morning everyone, thanks for joining.",
+    "time_ms": 5240,
+    "time_formatted": "00:05",
+    "timestamp_url": "https://tldv.io/app/meetings?t=5.240"
+  },
+  {
+    "index": 1,
+    "speaker": "Bob Smith",
+    "text": "Hi Alice, happy to be here.",
+    "time_ms": 8350,
+    "time_formatted": "00:08",
+    "timestamp_url": "https://tldv.io/app/meetings?t=8.350"
+  },
+  {
+    "index": 2,
+    "speaker": "Alice Johnson",
+    "text": "Let's review the project timeline for this quarter.",
+    "time_ms": 11200,
+    "time_formatted": "00:11",
+    "timestamp_url": "https://tldv.io/app/meetings?t=11.200"
+  },
+  {
+    "index": 3,
+    "speaker": "Bob Smith",
+    "text": "Sounds good. We have three major milestones to complete.",
+    "time_ms": 15800,
+    "time_formatted": "00:15",
+    "timestamp_url": "https://tldv.io/app/meetings?t=15.800"
+  }
+]

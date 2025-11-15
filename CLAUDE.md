@@ -8,6 +8,25 @@ This is a Python-based HTML transcript extractor that parses conversation transc
 - **tldv.io** - Meeting transcripts with word-level timestamps and real speaker names
 - **fireflies.ai** - Meeting transcripts with sentence-level timestamps and generic speaker labels
 
+## Project Structure
+
+```
+.
+├── run-extractor.py          # Main extraction script
+├── cli.py                     # CLI tool for easier usage
+├── Makefile                   # Make commands for common tasks
+├── requirements.txt           # Python dependencies
+├── .gitignore                # Git ignore patterns
+├── README.md                  # User documentation
+├── CLAUDE.md                  # This file
+├── examples/                  # Sample files and outputs
+│   ├── div_tldv.html         # tldv.io sample
+│   ├── div_fireflies.html    # fireflies.ai sample
+│   ├── output/               # Processed sample outputs
+│   └── README.md             # Examples documentation
+└── .venv/                    # Python virtual environment
+```
+
 ## Dependencies
 
 The project uses a Python virtual environment (`.venv`) with the following key dependencies:
@@ -17,6 +36,29 @@ The project uses a Python virtual environment (`.venv`) with the following key d
 
 ## Running the Script
 
+### Using CLI Tool (Recommended)
+```bash
+# Activate virtual environment
+source .venv/bin/activate
+
+# Extract a file
+python cli.py extract your-file.html
+
+# Process example files
+python cli.py example
+
+# Clean outputs
+python cli.py clean
+```
+
+### Using Makefile
+```bash
+make extract FILE=your-file.html
+make example
+make clean
+```
+
+### Direct Script Usage
 ```bash
 # Activate virtual environment
 source .venv/bin/activate
@@ -28,7 +70,7 @@ python run-extractor.py
 python run-extractor.py div2.html
 ```
 
-The script automatically detects the transcript format (tldv.io or fireflies.ai) and processes it accordingly. If no filename is provided, it defaults to processing `div.html`.
+The script automatically detects the transcript format (tldv.io or fireflies.ai) and processes it accordingly.
 
 ## HTML Input Structure
 

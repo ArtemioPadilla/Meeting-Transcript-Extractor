@@ -1,0 +1,34 @@
+[
+  {
+    "index": 0,
+    "speaker": "Speaker 1",
+    "text": "Good morning everyone, thanks for joining.",
+    "time_ms": 5240,
+    "time_formatted": "00:05",
+    "timestamp_url": null
+  },
+  {
+    "index": 1,
+    "speaker": "Speaker 2",
+    "text": "Hi Alice, happy to be here.",
+    "time_ms": 8350,
+    "time_formatted": "00:08",
+    "timestamp_url": null
+  },
+  {
+    "index": 2,
+    "speaker": "Speaker 1",
+    "text": "Let's review the project timeline for this quarter.",
+    "time_ms": 11200,
+    "time_formatted": "00:11",
+    "timestamp_url": null
+  },
+  {
+    "index": 3,
+    "speaker": "Speaker 2",
+    "text": "Sounds good. We have three major milestones to complete.",
+    "time_ms": 15800,
+    "time_formatted": "00:15",
+    "timestamp_url": null
+  }
+]

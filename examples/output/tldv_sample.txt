@@ -1,0 +1,6 @@
+=== TRANSCRIPCIÓN DE CONVERSACIÓN ===
+
+[00:05] Alice Johnson: Good morning everyone, thanks for joining.
+[00:08] Bob Smith: Hi Alice, happy to be here.
+[00:11] Alice Johnson: Let's review the project timeline for this quarter.
+[00:15] Bob Smith: Sounds good. We have three major milestones to complete.
